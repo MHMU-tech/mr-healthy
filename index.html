@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr. Healthy – simple. fresh. delicious | Koblenz Altstadt</title>
+  <meta name="description"
+    content="Mr. Healthy in Koblenz Altstadt offers handcrafted, nutritious wraps made with homemade spinach, beetroot and turmeric doughs. Koblenz's first restaurant with full nutritional transparency." />
+  <meta name="keywords"
+    content="Mr. Healthy, Koblenz, wraps, healthy food, Altstadt, falafel, spinach wrap, beetroot wrap, nutritional transparency" />
+  <meta property="og:title" content="Mr. Healthy – simple. fresh. delicious" />
+  <meta property="og:description"
+    content="Koblenz Altstadt's home for healthy, homemade wraps with full nutritional transparency." />
+  <meta property="og:type" content="restaurant" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo" id="nav-logo-link" aria-label="Mr. Healthy home">
+      <div class="nav-logo-icon" aria-hidden="true">
+        <!-- Accurate Mr. Healthy logo SVG -->
+        <svg viewBox="0 0 80 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Head: round with domed top (chef-hat feel) -->
+          <ellipse cx="40" cy="11" rx="8" ry="7" fill="#C9A84C" />
+          <path d="M32 11 Q32 4 40 4 Q48 4 48 11Z" fill="#C9A84C" />
+
+          <!-- Neck into torso Y-split -->
+          <line x1="40" y1="18" x2="40" y2="32" stroke="#C9A84C" stroke-width="5" stroke-linecap="round" />
+
+          <!-- Left arm: sweeps out left from shoulder -->
+          <path d="M40 24 Q28 22 16 28" stroke="#C9A84C" stroke-width="4.5" stroke-linecap="round" />
+          <!-- Left fist / hand area -->
+          <circle cx="14" cy="29" r="3.5" fill="#C9A84C" />
+
+          <!-- Right arm: sweeps out right from shoulder -->
+          <path d="M40 24 Q52 22 64 28" stroke="#C9A84C" stroke-width="4.5" stroke-linecap="round" />
+          <!-- Right fist / hand area -->
+          <circle cx="66" cy="29" r="3.5" fill="#C9A84C" />
+
+          <!-- Body Y lower split into two legs -->
+          <path d="M40 32 Q36 46 34 60" stroke="#C9A84C" stroke-width="4.5" stroke-linecap="round" />
+          <path d="M40 32 Q44 46 46 60" stroke="#C9A84C" stroke-width="4.5" stroke-linecap="round" />
+
+          <!-- LEFT HAND: Broccoli bouquet (green florets on brown stem) -->
+          <!-- Stem -->
+          <line x1="10" y1="29" x2="6" y2="18" stroke="#7B5C2A" stroke-width="2" stroke-linecap="round" />
+          <!-- Florets -->
+          <circle cx="4" cy="14" r="4.5" fill="#2D8C6A" />
+          <circle cx="10" cy="11" r="4" fill="#3DAA6B" />
+          <circle cx="6" cy="8" r="3" fill="#4DC878" />
+          <circle cx="14" cy="9" r="3.5" fill="#2D8C6A" />
+          <circle cx="10" cy="6" r="2.5" fill="#5FD490" />
+
+          <!-- RIGHT HAND: Spinach leaf fan (teal leaves) -->
+          <!-- Leaf 1 – centre upright -->
+          <path d="M68 28 Q70 20 68 13 Q66 20 68 28Z" fill="#2D8C6A" />
+          <!-- Leaf 2 – tilted right -->
+          <path d="M69 27 Q76 20 77 13 Q71 19 69 27Z" fill="#3DAA6B" />
+          <!-- Leaf 3 – far right -->
+          <path d="M70 26 Q78 22 82 16 Q74 20 70 26Z" fill="#2D8C6A" opacity=".85" />
+          <!-- Leaf 4 – tilted left -->
+          <path d="M67 27 Q61 19 59 13 Q65 20 67 27Z" fill="#3DAA6B" />
+          <!-- Leaf 5 – far left -->
+          <path d="M66 26 Q58 21 55 15 Q63 21 66 26Z" fill="#2D8C6A" opacity=".8" />
+          <!-- Stem of spinach -->
+          <line x1="68" y1="28" x2="68" y2="34" stroke="#7B5C2A" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </div>
+      <span class="nav-brand-text">Mr.<strong>Healthy</strong></span>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#hero" class="nav-link" id="nl-home">Home</a></li>
+      <li><a href="#concept" class="nav-link" id="nl-story">Our Story</a></li>
+      <li><a href="#nutrition" class="nav-link" id="nl-nutr">Nutrition</a></li>
+      <li><a href="#menu" class="nav-link" id="nl-menu">Menu</a></li>
+      <li><a href="#contact" class="nav-link" id="nl-contact">Find Us</a></li>
+    </ul>
+
+    <a href="#menu" class="nav-cta-btn" id="nav-order-btn">Order Now</a>
+
+    <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">
+      <span class="ham-bar"></span>
+      <span class="ham-bar"></span>
+      <span class="ham-bar"></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <ul role="list">
+      <li><a href="#hero" class="mob-link" id="mob-home">Home</a></li>
+      <li><a href="#concept" class="mob-link" id="mob-story">Our Story</a></li>
+      <li><a href="#nutrition" class="mob-link" id="mob-nutr">Nutrition</a></li>
+      <li><a href="#menu" class="mob-link" id="mob-menu">Menu</a></li>
+      <li><a href="#contact" class="mob-link" id="mob-contact">Find Us</a></li>
+    </ul>
+  </div>
+
+
+  <!-- ══════════════════════════════════════
+       HERO SECTION
+  ══════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-label="Hero – welcome section">
+
+    <!-- Anti-gravity particle canvas -->
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- Floating ingredients layer -->
+    <div class="float-field" id="float-field" aria-hidden="true">
+
+      <!-- 7 Spinach Leaves -->
+      <div class="floater leaf" style="--x:7%;--delay:0s;--dur:8s;--size:38px;--rot:20deg">
+        <svg viewBox="0 0 40 52">
+          <path d="M20 50C20 50 3 35 3 18C3 9 10 1 20 1C30 1 37 9 37 18C37 35 20 50 20 50Z" fill="#3DAA6B" />
+          <line x1="20" y1="2" x2="20" y2="50" stroke="#1A6E52" stroke-width="1.5" />
+          <line x1="20" y1="20" x2="9" y2="11" stroke="#1A6E52" stroke-width="1" />
+          <line x1="20" y1="30" x2="31" y2="21" stroke="#1A6E52" stroke-width="1" />
+        </svg>
+      </div>
+      <div class="floater leaf" style="--x:17%;--delay:1.8s;--dur:10s;--size:32px;--rot:-15deg">
+        <svg viewBox="0 0 40 52">
+          <path d="M20 50C20 50 3 35 3 18C3 9 10 1 20 1C30 1 37 9 37 18C37 35 20 50 20 50Z" fill="#4DC878" />
+          <line x1="20" y1="2" x2="20" y2="50" stroke="#2D8C6A" stroke-width="1.5" />
+        </svg>
+      </div>
+      <div class="floater leaf" style="--x:74%;--delay:3.2s;--dur:9.5s;--size:42px;--rot:35deg">
+        <svg viewBox="0 0 40 52">
+          <path d="M20 50C20 50 3 35 3 18C3 9 10 1 20 1C30 1 37 9 37 18C37 35 20 50 20 50Z" fill="#2D8C6A" />
+          <line x1="20" y1="2" x2="20" y2="50" stroke="#1A6E52" stroke-width="1.5" />
+        </svg>
+      </div>
+      <div class="floater leaf" style="--x:84%;--delay:0.6s;--dur:11s;--size:28px;--rot:-30deg">
+        <svg viewBox="0 0 40 52">
+          <path d="M20 50C20 50 3 35 3 18C3 9 10 1 20 1C30 1 37 9 37 18C37 35 20 50 20 50Z" fill="#6BE89A"
+            opacity=".8" />
+        </svg>
+      </div>
+      <div class="floater leaf" style="--x:44%;--delay:2.4s;--dur:12s;--size:35px;--rot:10deg">
+        <svg viewBox="0 0 40 52">
+          <path d="M20 50C20 50 3 35 3 18C3 9 10 1 20 1C30 1 37 9 37 18C37 35 20 50 20 50Z" fill="#3DAA6B"
+            opacity=".7" />
+        </svg>
+      </div>
+      <div class="floater leaf" style="--x:59%;--delay:4.5s;--dur:7.5s;--size:24px;--rot:-5deg">
+        <svg viewBox="0 0 40 52">
+          <path d="M20 50C20 50 3 35 3 18C3 9 10 1 20 1C30 1 37 9 37 18C37 35 20 50 20 50Z" fill="#5FD490"
+            opacity=".6" />
+        </svg>
+      </div>
+      <div class="floater leaf" style="--x:92%;--delay:6s;--dur:9s;--size:30px;--rot:50deg">
+        <svg viewBox="0 0 40 52">
+          <path d="M20 50C20 50 3 35 3 18C3 9 10 1 20 1C30 1 37 9 37 18C37 35 20 50 20 50Z" fill="#2D8C6A"
+            opacity=".9" />
+        </svg>
+      </div>
+
+      <!-- 4 Beetroot Slices -->
+      <div class="floater beet" style="--x:29%;--delay:1s;--dur:9s;--size:44px;--rot:0deg">
+        <svg viewBox="0 0 52 52">
+          <circle cx="26" cy="26" r="24" fill="#7B2D5E" />
+          <circle cx="26" cy="26" r="18" fill="#9D3B76" />
+          <circle cx="26" cy="26" r="10" fill="#7B2D5E" />
+          <circle cx="26" cy="26" r="4" fill="#5A1F45" />
+          <line x1="26" y1="2" x2="26" y2="50" stroke="#B85A8E" stroke-width=".8" />
+          <line x1="2" y1="26" x2="50" y2="26" stroke="#B85A8E" stroke-width=".8" />
+          <line x1="8" y1="8" x2="44" y2="44" stroke="#B85A8E" stroke-width=".5" />
+          <line x1="44" y1="8" x2="8" y2="44" stroke="#B85A8E" stroke-width=".5" />
+        </svg>
+      </div>
+      <div class="floater beet" style="--x:54%;--delay:5.2s;--dur:13s;--size:36px;--rot:20deg">
+        <svg viewBox="0 0 52 52">
+          <circle cx="26" cy="26" r="24" fill="#8C3268" />
+          <circle cx="26" cy="26" r="16" fill="#A8458C" />
+          <circle cx="26" cy="26" r="8" fill="#7B2D5E" />
+        </svg>
+      </div>
+      <div class="floater beet" style="--x:2%;--delay:2.8s;--dur:10.5s;--size:32px;--rot:-10deg">
+        <svg viewBox="0 0 52 52">
+          <circle cx="26" cy="26" r="24" fill="#7B2D5E" opacity=".8" />
+          <circle cx="26" cy="26" r="13" fill="#9D3B76" opacity=".8" />
+        </svg>
+      </div>
+      <div class="floater beet" style="--x:70%;--delay:7s;--dur:11s;--size:28px;--rot:40deg">
+        <svg viewBox="0 0 52 52">
+          <circle cx="26" cy="26" r="24" fill="#A8458C" opacity=".7" />
+        </svg>
+      </div>
+
+      <!-- 5 Falafel Balls -->
+      <div class="floater falafel" style="--x:5%;--delay:3.1s;--dur:11s;--size:40px;--rot:0deg">
+        <svg viewBox="0 0 46 46">
+          <circle cx="23" cy="23" r="21" fill="#C47C3A" />
+          <circle cx="23" cy="23" r="16" fill="#D4914E" />
+          <circle cx="16" cy="16" r="2.2" fill="#8B4C1E" />
+          <circle cx="29" cy="19" r="1.8" fill="#8B4C1E" />
+          <circle cx="23" cy="30" r="2" fill="#A05C25" />
+          <circle cx="14" cy="27" r="1.2" fill="#8B4C1E" />
+          <circle cx="30" cy="29" r="1.5" fill="#A05C25" />
+        </svg>
+      </div>
+      <div class="floater falafel" style="--x:37%;--delay:0.9s;--dur:8.8s;--size:34px;--rot:-20deg">
+        <svg viewBox="0 0 46 46">
+          <circle cx="23" cy="23" r="21" fill="#B86E2E" />
+          <circle cx="23" cy="23" r="15" fill="#CA8040" />
+          <circle cx="17" cy="17" r="2" fill="#8B4C1E" />
+        </svg>
+      </div>
+      <div class="floater falafel" style="--x:69%;--delay:6.3s;--dur:9.8s;--size:38px;--rot:15deg">
+        <svg viewBox="0 0 46 46">
+          <circle cx="23" cy="23" r="21" fill="#C47C3A" />
+          <circle cx="23" cy="23" r="16" fill="#D4914E" />
+        </svg>
+      </div>
+      <div class="floater falafel" style="--x:21%;--delay:4.2s;--dur:12s;--size:30px;--rot:30deg">
+        <svg viewBox="0 0 46 46">
+          <circle cx="23" cy="23" r="21" fill="#C47C3A" opacity=".85" />
+        </svg>
+      </div>
+      <div class="floater falafel" style="--x:90%;--delay:2s;--dur:9s;--size:26px;--rot:-40deg">
+        <svg viewBox="0 0 46 46">
+          <circle cx="23" cy="23" r="21" fill="#D4914E" opacity=".75" />
+        </svg>
+      </div>
+
+      <!-- 5 Pumpkin Seeds -->
+      <div class="floater seed" style="--x:13%;--delay:2.1s;--dur:7.8s;--size:22px;--rot:20deg">
+        <svg viewBox="0 0 22 36">
+          <ellipse cx="11" cy="18" rx="8" ry="16" fill="#4A7C59" />
+          <ellipse cx="11" cy="18" rx="5" ry="11" fill="#5D9E71" />
+        </svg>
+      </div>
+      <div class="floater seed" style="--x:41%;--delay:5.8s;--dur:9.2s;--size:18px;--rot:-25deg">
+        <svg viewBox="0 0 22 36">
+          <ellipse cx="11" cy="18" rx="8" ry="16" fill="#3D6648" />
+          <ellipse cx="11" cy="18" rx="5" ry="11" fill="#4F8460" />
+        </svg>
+      </div>
+      <div class="floater seed" style="--x:77%;--delay:1.3s;--dur:8.3s;--size:20px;--rot:10deg">
+        <svg viewBox="0 0 22 36">
+          <ellipse cx="11" cy="18" rx="8" ry="16" fill="#4A7C59" opacity=".8" />
+        </svg>
+      </div>
+      <div class="floater seed" style="--x:63%;--delay:7.4s;--dur:10.8s;--size:16px;--rot:55deg">
+        <svg viewBox="0 0 22 36">
+          <ellipse cx="11" cy="18" rx="8" ry="16" fill="#5D9E71" opacity=".7" />
+        </svg>
+      </div>
+      <div class="floater seed" style="--x:50%;--delay:0.4s;--dur:13s;--size:14px;--rot:-10deg">
+        <svg viewBox="0 0 22 36">
+          <ellipse cx="11" cy="18" rx="8" ry="16" fill="#3DAA6B" opacity=".6" />
+        </svg>
+      </div>
+
+      <!-- 2 Lemon Wedges -->
+      <div class="floater lemon" style="--x:87%;--delay:3.7s;--dur:11.2s;--size:46px;--rot:10deg">
+        <svg viewBox="0 0 54 54">
+          <path d="M27 3 L51 47 L3 47 Z" fill="#F5D547" />
+          <path d="M27 9 L47 47 L7 47 Z" fill="#F9E97A" />
+          <line x1="27" y1="9" x2="27" y2="47" stroke="#DDB830" stroke-width="1.2" />
+          <line x1="17" y1="28" x2="37" y2="28" stroke="#DDB830" stroke-width=".8" />
+        </svg>
+      </div>
+      <div class="floater lemon" style="--x:32%;--delay:1.4s;--dur:9.3s;--size:38px;--rot:-20deg">
+        <svg viewBox="0 0 54 54">
+          <path d="M27 3 L51 47 L3 47 Z" fill="#F5D547" opacity=".8" />
+          <path d="M27 9 L47 47 L7 47 Z" fill="#F9E97A" opacity=".8" />
+        </svg>
+      </div>
+
+    </div><!-- /.float-field -->
+
+    <!-- Hero Central Content -->
+    <div class="hero-content" id="hero-content">
+      <div class="hero-logo-wrap" id="hero-logo-wrap">
+        <div class="logo-ring" aria-hidden="true"></div>
+        <div class="logo-ring ring-2" aria-hidden="true"></div>
+        <div class="logo-spinner" id="logo-spinner">
+          <img
+            src="5f39c9ae-68f6-460c-bd58-ca3417d486e9_2048x1365_Q80Fl564t480r1521b1196Mcrop_940x350_F9C9A0400A337E15BAB7E8955FE3F1E5.jpg"
+            alt="Mr. Healthy storefront with logo in Koblenz Altstadt" class="logo-img" id="hero-logo-img" />
+        </div>
+        <div class="logo-glow" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-text-block">
+        <h1 class="hero-h1" id="hero-h1">
+          <span class="h1-mr">Mr.</span><span class="h1-healthy">Healthy</span>
+        </h1>
+        <h2 class="hero-tagline" id="hero-tagline">simple. fresh. delicious</h2>
+        <p class="hero-sub" id="hero-sub">Koblenz Altstadt's Home for Healthy, Homemade Wraps</p>
+        <div class="hero-btns">
+          <a href="#menu" class="btn-primary" id="cta-explore">
+            Explore the Menu
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#concept" class="btn-ghost" id="cta-story">Our Story</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" id="scroll-indicator" aria-hidden="true">
+      <span class="scroll-label">Scroll</span>
+      <div class="scroll-track">
+        <div class="scroll-thumb"></div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       SECTION 2 – CONCEPT / OUR STORY
+  ══════════════════════════════════════ -->
+  <section class="concept-section" id="concept" aria-labelledby="concept-h2">
+
+    <div class="container">
+      <div class="section-label reveal" aria-hidden="true">Our Story</div>
+      <h2 class="section-h2 reveal" id="concept-h2">
+        A New Culinary Option<br />for <span class="accent-green">Koblenz</span>
+      </h2>
+
+      <div class="concept-grid">
+
+        <!-- WRAP SHOWCASE -->
+        <div class="wrap-showcase reveal-left" id="wrap-showcase">
+
+          <div class="wrap-card" id="wrap-beet" tabindex="0" aria-label="Beetroot falafel wrap – hover to interact">
+            <div class="wrap-frame">
+              <img
+                src="9e0cdc49-358c-4578-bedb-613c9ba74f77_1365x2048_Q80Fl115t994r1073b1680Mcrop_944x708_B9B429609442501B336E79221FC5BBD1.jpg"
+                alt="Beetroot dough wrap with golden falafel, arugula, pumpkin seeds and lemon on a wooden board"
+                class="wrap-photo" loading="lazy" />
+            </div>
+            <div class="wrap-label-bar">
+              <span class="wrap-dot" style="background:#7B2D5E"></span>
+              Beetroot · Falafel · Arugula
+            </div>
+            <div class="detach-chip chip-a" aria-hidden="true">🌿 Falafel</div>
+            <div class="detach-chip chip-b" aria-hidden="true">🌱 Pumpkin Seed</div>
+            <div class="detach-chip chip-c" aria-hidden="true">🍋 Lemon</div>
+          </div>
+
+          <div class="wrap-card wrap-card-offset" id="wrap-spinach" tabindex="0"
+            aria-label="Spinach chicken wrap – hover to interact">
+            <div class="wrap-frame">
+              <img
+                src="184e823e-2741-412e-b769-99279fef91f4_1367x2048_Q80Fl264t983r1025b1306Mcrop_944x708_3C95CFC194FAE8618C79160619B6DE75.jpg"
+                alt="Spinach dough wrap with roasted chicken and fresh greens held in black gloves" class="wrap-photo"
+                loading="lazy" />
+            </div>
+            <div class="wrap-label-bar">
+              <span class="wrap-dot" style="background:#2D8C6A"></span>
+              Spinach · Chicken · Greens
+            </div>
+            <div class="detach-chip chip-d" aria-hidden="true">🍗 Chicken</div>
+            <div class="detach-chip chip-e" aria-hidden="true">🥬 Spinach</div>
+          </div>
+
+        </div>
+
+        <!-- STORY TEXT -->
+        <div class="concept-copy reveal-right">
+          <div class="dough-pills" aria-label="Dough varieties available">
+            <span class="pill pill-green">🌿 Spinach Dough</span>
+            <span class="pill pill-beet">🟣 Beetroot Dough</span>
+            <span class="pill pill-gold">🟡 Turmeric Dough</span>
+          </div>
+
+          <h3 class="concept-sub-h3">From Scratch,<br />With Purpose</h3>
+
+          <p class="concept-p">
+            Arshad's vision was bold but simple: create wraps that are <strong>genuinely</strong> good for you — not
+            just labelled as healthy. Every tortilla is made in-house using vibrant, natural doughs — deep purple
+            beetroot, vivid green spinach, and warming golden turmeric.
+          </p>
+          <p class="concept-p">
+            Inside every wrap: a balanced medley of fresh vegetables, quality proteins — tender slow-roasted chicken or
+            crispy golden falafel — topped with arugula, pumpkin seeds, and a squeeze of lemon. No hidden ingredients.
+            No shortcuts. Just honest food.
+          </p>
+          <p class="concept-p">
+            What started as a personal passion became Koblenz Altstadt's most talked-about lunch destination — because
+            real food, made with real care, speaks for itself.
+          </p>
+
+          <div class="concept-stats">
+            <div class="stat-card" id="stat-doughs">
+              <span class="stat-num">3</span>
+              <span class="stat-lbl">Homemade<br />Doughs</span>
+            </div>
+            <div class="stat-card" id="stat-rank">
+              <span class="stat-num">#1</span>
+              <span class="stat-lbl">Nutritionally<br />Transparent</span>
+            </div>
+            <div class="stat-card" id="stat-fresh">
+              <span class="stat-num">100%</span>
+              <span class="stat-lbl">Fresh<br />Daily</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       SECTION 3 – NUTRITIONAL TRANSPARENCY
+  ══════════════════════════════════════ -->
+  <section class="nutrition-section" id="nutrition" aria-labelledby="nutr-h2">
+
+    <!-- Ambient background orbs -->
+    <div class="nutr-orbs" aria-hidden="true">
+      <div class="nutr-orb orb1"></div>
+      <div class="nutr-orb orb2"></div>
+      <div class="nutr-orb orb3"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-label reveal" style="--badge-col:#C9A84C;--badge-bg:rgba(201,168,76,.12)">Nutritional
+        Transparency</div>
+      <h2 class="section-h2 light-h2 reveal" id="nutr-h2">
+        Koblenz's <span class="accent-gold">First</span><br />Restaurant with Full Nutritional Clarity
+      </h2>
+      <p class="section-intro reveal">
+        Every wrap arrives with complete macro and micro-nutrient data. No guessing, no opacity.
+        Tailored menus for sensitive stomachs, gluten-aware diners, and every kind of healthy eater.
+      </p>
+
+      <!-- Arena: central wrap + floating panels -->
+      <div class="nutr-arena" id="nutr-arena" aria-label="Interactive nutritional information display">
+
+        <!-- Central feature wrap -->
+        <div class="central-wrap reveal" id="central-wrap">
+          <div class="cw-halo" aria-hidden="true"></div>
+          <div class="cw-halo halo2" aria-hidden="true"></div>
+          <img
+            src="184e823e-2741-412e-b769-99279fef91f4_1367x2048_Q80Fl264t983r1025b1306Mcrop_944x708_3C95CFC194FAE8618C79160619B6DE75.jpg"
+            alt="Spinach dough wrap cross-section showing chicken and fresh greens" class="cw-img" id="nutr-wrap-img"
+            loading="lazy" />
+          <div class="cw-caption">Spinach Chicken Wrap</div>
+        </div>
+
+        <!-- Nutrition panels (SVG connector lines drawn by JS) -->
+        <button class="nutr-panel p-calories" id="np-calories" aria-label="Calories: 420 kcal per wrap">
+          <span class="np-icon">🔥</span>
+          <span class="np-val">420</span>
+          <span class="np-unit">kcal</span>
+          <span class="np-name">Calories</span>
+        </button>
+
+        <button class="nutr-panel p-protein" id="np-protein" aria-label="Protein: 34g per wrap">
+          <span class="np-icon">💪</span>
+          <span class="np-val">34g</span>
+          <span class="np-unit">protein</span>
+          <span class="np-name">Protein</span>
+        </button>
+
+        <button class="nutr-panel p-fat" id="np-fat" aria-label="Healthy fats: 12g per wrap">
+          <span class="np-icon">🥑</span>
+          <span class="np-val">12g</span>
+          <span class="np-unit">healthy fat</span>
+          <span class="np-name">Fats</span>
+        </button>
+
+        <button class="nutr-panel p-vitamins" id="np-vitamins" aria-label="Rich in vitamins A, C, K and B6">
+          <span class="np-icon">🌿</span>
+          <span class="np-val">A·C·K</span>
+          <span class="np-unit">vitamins</span>
+          <span class="np-name">Vitamins</span>
+        </button>
+
+        <button class="nutr-panel p-stomach" id="np-stomach" aria-label="Sensitive stomach friendly">
+          <span class="np-icon">✅</span>
+          <span class="np-val">Gentle</span>
+          <span class="np-unit">on digestion</span>
+          <span class="np-name">Stomach Friendly</span>
+        </button>
+
+        <button class="nutr-panel p-gluten" id="np-gluten" aria-label="Gluten-free options available">
+          <span class="np-icon">🌾</span>
+          <span class="np-val">GF</span>
+          <span class="np-unit">options</span>
+          <span class="np-name">Gluten-Aware</span>
+        </button>
+
+        <!-- SVG beam canvas for connector lines -->
+        <svg class="beam-svg" id="beam-svg" aria-hidden="true"></svg>
+
+      </div>
+
+      <!-- Trust row -->
+      <div class="trust-row reveal">
+        <div class="trust-pill" id="tp-gf">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <circle cx="10" cy="10" r="9" fill="none" stroke="#C9A84C" stroke-width="1.5" />
+            <path d="M6 10l3 3 5-6" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          Gluten-Free Options
+        </div>
+        <div class="trust-pill" id="tp-intol">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <circle cx="10" cy="10" r="9" fill="none" stroke="#2D8C6A" stroke-width="1.5" />
+            <path d="M6 10l3 3 5-6" stroke="#2D8C6A" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          Intolerance Aware
+        </div>
+        <div class="trust-pill" id="tp-fresh">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <circle cx="10" cy="10" r="9" fill="none" stroke="#3DAA6B" stroke-width="1.5" />
+            <path d="M6 10l3 3 5-6" stroke="#3DAA6B" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          100% Fresh Daily
+        </div>
+        <div class="trust-pill" id="tp-hmade">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <circle cx="10" cy="10" r="9" fill="none" stroke="#C9A84C" stroke-width="1.5" />
+            <path d="M6 10l3 3 5-6" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          Homemade Doughs
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       SECTION 4 – MENU HIGHLIGHTS
+  ══════════════════════════════════════ -->
+  <section class="menu-section" id="menu" aria-labelledby="menu-h2">
+    <div class="container">
+      <div class="section-label reveal">Menu Highlights</div>
+      <h2 class="section-h2 reveal" id="menu-h2">
+        Choose Your <span class="accent-green">Wrap</span>
+      </h2>
+      <p class="section-intro reveal">Three signature doughs. Endless fresh combinations. Always handmade — every single
+        day.</p>
+    </div>
+
+    <div class="gallery-track-wrap" id="gallery-track-wrap">
+      <div class="gallery-track" id="gallery-track" role="list">
+
+        <!-- Card 1 – Beetroot -->
+        <article class="menu-card" id="mc-beet" role="listitem" tabindex="0"
+          aria-label="Beetroot Falafel Wrap menu item">
+          <div class="mc-img-wrap">
+            <img
+              src="9e0cdc49-358c-4578-bedb-613c9ba74f77_1365x2048_Q80Fl115t994r1073b1680Mcrop_944x708_B9B429609442501B336E79221FC5BBD1.jpg"
+              alt="Two beetroot wraps on a wooden board with falafel, pumpkin seeds, and lemon" class="mc-img"
+              loading="lazy" />
+            <div class="mc-shine" aria-hidden="true"></div>
+            <div class="mc-hover-reveal" aria-hidden="true">
+              <span>Beetroot · Arugula · Falafel · Pumpkin · Lemon Tahini</span>
+            </div>
+          </div>
+          <div class="mc-body">
+            <div class="mc-dough-tag" style="--tc:#7B2D5E">Beetroot Dough</div>
+            <h3 class="mc-title">The Purple Powerhouse</h3>
+            <p class="mc-desc">Golden falafel, fresh arugula, pumpkin seeds & zesty lemon tahini inside a deep-purple
+              homemade tortilla.</p>
+            <div class="mc-macros" aria-label="Macros per wrap">
+              <span>🔥 380 kcal</span>
+              <span>💪 22g</span>
+              <span class="badge-vegan">🌱 Vegan</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 – Spinach (Featured) -->
+        <article class="menu-card card-featured" id="mc-spinach" role="listitem" tabindex="0"
+          aria-label="Spinach Chicken Wrap menu item – best seller">
+          <div class="featured-badge" aria-label="Best seller">★ Best Seller</div>
+          <div class="mc-img-wrap">
+            <img
+              src="184e823e-2741-412e-b769-99279fef91f4_1367x2048_Q80Fl264t983r1025b1306Mcrop_944x708_3C95CFC194FAE8618C79160619B6DE75.jpg"
+              alt="Spinach wrap with chicken and greens in black gloves" class="mc-img" loading="lazy" />
+            <div class="mc-shine" aria-hidden="true"></div>
+            <div class="mc-hover-reveal" aria-hidden="true">
+              <span>Spinach · Chicken · Cucumber · Herbs · Avocado Spread</span>
+            </div>
+          </div>
+          <div class="mc-body">
+            <div class="mc-dough-tag" style="--tc:#2D8C6A">Spinach Dough</div>
+            <h3 class="mc-title">The Green Machine</h3>
+            <p class="mc-desc">Slow-roasted chicken, crisp cucumber, fresh herbs & creamy avocado in a vivid green
+              spinach tortilla. A nutritional masterpiece.</p>
+            <div class="mc-macros" aria-label="Macros per wrap">
+              <span>🔥 420 kcal</span>
+              <span>💪 34g</span>
+              <span class="badge-protein">🥩 High Protein</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 – Turmeric -->
+        <article class="menu-card" id="mc-turmeric" role="listitem" tabindex="0"
+          aria-label="Turmeric Veggie Wrap menu item">
+          <div class="mc-img-wrap">
+            <div class="placeholder-art turmeric-art" aria-label="Turmeric wrap illustration">
+              <div class="pa-bg"></div>
+              <div class="pa-emoji">🌾</div>
+              <div class="pa-orbits" aria-hidden="true">
+                <span class="pa-orb" style="--od:60px;--oa:0deg;--oc:#F7C948"></span>
+                <span class="pa-orb" style="--od:80px;--oa:120deg;--oc:#DDB830"></span>
+                <span class="pa-orb" style="--od:100px;--oa:240deg;--oc:#F5D547"></span>
+              </div>
+              <div class="pa-label">Turmeric Dough</div>
+            </div>
+            <div class="mc-shine" aria-hidden="true"></div>
+          </div>
+          <div class="mc-body">
+            <div class="mc-dough-tag" style="--tc:#A8810A">Turmeric Dough</div>
+            <h3 class="mc-title">The Golden Glow</h3>
+            <p class="mc-desc">Roasted root veg, chickpeas, baby spinach & warming spices inside a sun-golden turmeric
+              tortilla. Anti-inflammatory goodness.</p>
+            <div class="mc-macros" aria-label="Macros per wrap">
+              <span>🔥 350 kcal</span>
+              <span>💪 18g</span>
+              <span class="badge-vegan">🌱 Vegan · GF</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 – Seasonal -->
+        <article class="menu-card" id="mc-seasonal" role="listitem" tabindex="0"
+          aria-label="Seasonal Special Wrap menu item">
+          <div class="mc-img-wrap">
+            <div class="placeholder-art seasonal-art" aria-label="Seasonal wrap illustration">
+              <div class="pa-bg"></div>
+              <div class="pa-emoji">🌻</div>
+              <div class="pa-orbits" aria-hidden="true">
+                <span class="pa-orb" style="--od:60px;--oa:30deg;--oc:#4DC878"></span>
+                <span class="pa-orb" style="--od:85px;--oa:150deg;--oc:#3DAA6B"></span>
+                <span class="pa-orb" style="--od:105px;--oa:270deg;--oc:#6BE89A"></span>
+              </div>
+              <div class="pa-label">Chef's Choice</div>
+            </div>
+            <div class="mc-shine" aria-hidden="true"></div>
+          </div>
+          <div class="mc-body">
+            <div class="mc-dough-tag" style="--tc:#3DAA6B">Chef's Choice</div>
+            <h3 class="mc-title">The Seasonal Surprise</h3>
+            <p class="mc-desc">Rotating with the seasons, this wrap showcases the best local produce Koblenz has to
+              offer. Ask Arshad — it's always something special.</p>
+            <div class="mc-macros" aria-label="Macros per wrap">
+              <span>🔥 Varies</span>
+              <span>💪 Seasonal</span>
+              <span class="badge-fresh">🌿 Always Fresh</span>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /.gallery-track -->
+      <button class="gallery-arrow arr-left" id="arr-left" aria-label="Scroll menu left">&#8592;</button>
+      <button class="gallery-arrow arr-right" id="arr-right" aria-label="Scroll menu right">&#8594;</button>
+    </div>
+
+    <div class="gallery-hint" aria-hidden="true">← drag or use arrows →</div>
+
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       FOOTER / FIND US
+  ══════════════════════════════════════ -->
+  <footer class="footer" id="contact" aria-labelledby="footer-h2">
+
+    <!-- Dancing figures canvas -->
+    <canvas id="dance-canvas" aria-hidden="true"></canvas>
+
+    <div class="footer-container">
+
+      <div class="footer-brand-col">
+        <div class="footer-big-icon" aria-hidden="true">
+          <!-- Accurate Mr. Healthy logo SVG (footer, larger) -->
+          <svg viewBox="0 0 90 108" fill="none">
+            <!-- Head: round with domed top -->
+            <ellipse cx="45" cy="12" rx="9" ry="8" fill="#C9A84C" />
+            <path d="M36 12 Q36 4 45 4 Q54 4 54 12Z" fill="#C9A84C" />
+
+            <!-- Neck & torso -->
+            <line x1="45" y1="20" x2="45" y2="36" stroke="#C9A84C" stroke-width="6" stroke-linecap="round" />
+
+            <!-- Left arm -->
+            <path d="M45 27 Q31 25 18 32" stroke="#C9A84C" stroke-width="5" stroke-linecap="round" />
+            <circle cx="16" cy="33" r="4" fill="#C9A84C" />
+
+            <!-- Right arm -->
+            <path d="M45 27 Q59 25 72 32" stroke="#C9A84C" stroke-width="5" stroke-linecap="round" />
+            <circle cx="74" cy="33" r="4" fill="#C9A84C" />
+
+            <!-- Legs Y-split -->
+            <path d="M45 36 Q40 52 38 68" stroke="#C9A84C" stroke-width="5" stroke-linecap="round" />
+            <path d="M45 36 Q50 52 52 68" stroke="#C9A84C" stroke-width="5" stroke-linecap="round" />
+
+            <!-- LEFT: Broccoli -->
+            <line x1="12" y1="33" x2="8" y2="20" stroke="#7B5C2A" stroke-width="2.5" stroke-linecap="round" />
+            <circle cx="5" cy="15" r="5.5" fill="#2D8C6A" />
+            <circle cx="12" cy="12" r="5" fill="#3DAA6B" />
+            <circle cx="7" cy="8" r="4" fill="#4DC878" />
+            <circle cx="16" cy="9" r="4.5" fill="#2D8C6A" />
+            <circle cx="11" cy="5" r="3" fill="#5FD490" />
+
+            <!-- RIGHT: Spinach fan -->
+            <path d="M76 32 Q78 22 76 14 Q74 22 76 32Z" fill="#2D8C6A" />
+            <path d="M77 31 Q85 23 86 14 Q80 22 77 31Z" fill="#3DAA6B" />
+            <path d="M78 30 Q87 25 91 17 Q83 23 78 30Z" fill="#2D8C6A" opacity=".85" />
+            <path d="M75 31 Q68 22 66 14 Q73 23 75 31Z" fill="#3DAA6B" />
+            <path d="M74 30 Q65 24 62 16 Q70 23 74 30Z" fill="#2D8C6A" opacity=".8" />
+            <line x1="76" y1="32" x2="76" y2="40" stroke="#7B5C2A" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </div>
+        <h2 class="footer-name" id="footer-h2">Mr.<strong>Healthy</strong></h2>
+        <p class="footer-slogan">simple. fresh. delicious</p>
+        <p class="footer-about-txt">Koblenz's home for handcrafted, nutritionally transparent wraps — made with love,
+          served with honesty.</p>
+        <div class="social-row" aria-label="Social media links">
+          <a href="#" class="social-icon" id="si-instagram" aria-label="Visit us on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="4.5" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <a href="#" class="social-icon" id="si-facebook" aria-label="Visit us on Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+            </svg>
+          </a>
+          <a href="#" class="social-icon" id="si-tiktok" aria-label="Visit us on TikTok">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M9 12a4 4 0 104 4V4a5 5 0 005 5" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-col-h" id="footer-location-h">Find Us</h3>
+        <address class="footer-addr" aria-labelledby="footer-location-h">
+          <div class="fa-row" id="fa-address">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+              <circle cx="12" cy="9" r="2.5" />
+            </svg>
+            <span>Münzstraße 10<br />56068 Koblenz<br />(Altstadt)</span>
+          </div>
+          <div class="fa-row" id="fa-hours">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12,6 12,12 16,14" />
+            </svg>
+            <span>Mon–Sat: 11:00–20:00<br />Sun: 12:00–18:00</span>
+          </div>
+        </address>
+        <a href="https://maps.google.com?q=Münzstraße+10+Koblenz" class="map-link" id="footer-map-link" target="_blank"
+          rel="noopener noreferrer" aria-label="Open location in Google Maps">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+          Open in Maps
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-col-h" id="footer-contact-h">Get in Touch</h3>
+        <div class="contact-links" aria-labelledby="footer-contact-h">
+          <a href="tel:+49261XXXXXXX" class="contact-link" id="footer-phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.07 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.28-1.28a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+            </svg>
+            Call Us
+          </a>
+          <a href="mailto:hello@mr-healthy.de" class="contact-link" id="footer-email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            Email Us
+          </a>
+        </div>
+
+        <div class="newsletter-box" aria-label="Newsletter signup">
+          <p class="nl-heading">Stay in the Loop</p>
+          <form class="nl-form" id="newsletter-form" aria-label="Newsletter subscription form" novalidate>
+            <label for="nl-email" class="sr-only">Your email address</label>
+            <input type="email" id="nl-email" name="email" placeholder="your@email.com" class="nl-input"
+              autocomplete="email" required aria-required="true" />
+            <button type="submit" class="nl-submit" id="nl-submit-btn" aria-label="Subscribe to newsletter">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+    </div><!-- /.footer-container -->
+
+    <div class="footer-bottom-bar">
+      <p>© 2025 Mr. Healthy, Koblenz. All rights reserved.</p>
+      <p>Münzstraße 10 · 56068 Koblenz · <a href="#">Privacy</a> · <a href="#">Impressum</a></p>
+    </div>
+
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="btt-btn" aria-label="Scroll back to top" title="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="18,15 12,9 6,15" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
